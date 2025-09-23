@@ -59,7 +59,7 @@ DLSS-like super resolution solution featuring:
 ## 📈 GitHub Activity
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=yanbingxu&show_icons=true&theme=radical&count_private=true&include_all_commits=true&hide_border=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=yanbingxu&show_icons=true&theme=radical&count_private=true&include_all_commits=true&hide_border=true&cache_seconds=60" />
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yanbingxu&layout=compact&theme=radical&hide_border=true&langs_count=8" />
 </p>
 
