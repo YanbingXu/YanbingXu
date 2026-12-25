@@ -36,26 +36,20 @@ Open-source 3D virtual cassette player for iOS & iPadOS — anisotropic brushed-
 
 <table>
   <tr>
-    <td align="center" width="33.3%">
-      <a href="https://github.com/YanbingXu/cassette-ios">
-        <img src="https://raw.githubusercontent.com/YanbingXu/cassette-ios/main/evidence/V1.6/themes/t01-silver.png" alt="T-01 Classic Silver PBR" />
-      </a>
+    <td align="center" valign="top" width="33.3%">
+      <a href="https://github.com/YanbingXu/cassette-ios"><img src="https://raw.githubusercontent.com/YanbingXu/cassette-ios/main/evidence/V1.6/themes/t01-silver.png" alt="T-01 Classic Silver PBR" /></a>
       <br />
       <sub><b>T-01 Classic Silver</b> · Metal PBR &amp; IBL</sub>
     </td>
-    <td align="center" width="33.3%">
-      <a href="https://github.com/YanbingXu/cassette-ios">
-        <img src="https://raw.githubusercontent.com/YanbingXu/cassette-ios/main/evidence/V1.6/themes/c03-transparent.png" alt="C-03 Clear Edition" />
-      </a>
+    <td align="center" valign="top" width="33.3%">
+      <a href="https://github.com/YanbingXu/cassette-ios"><img src="https://raw.githubusercontent.com/YanbingXu/cassette-ios/main/evidence/V1.6/themes/c03-transparent.png" alt="C-03 Clear Edition" /></a>
       <br />
       <sub><b>C-03 Clear Edition</b> · 3-Gear Drive Train</sub>
     </td>
-    <td align="center" width="33.3%">
-      <a href="https://github.com/YanbingXu/cassette-ios">
-        <img src="https://raw.githubusercontent.com/YanbingXu/cassette-ios/main/evidence/V1.6/simulator/ipad-pro-v16-workbench.png" alt="iPad Pro Studio Workbench" />
-      </a>
+    <td align="center" valign="top" width="33.3%">
+      <a href="https://github.com/YanbingXu/cassette-ios"><img src="https://raw.githubusercontent.com/YanbingXu/cassette-ios/main/evidence/V1.6/themes/t01-shell-orange-sideb.png" alt="Studio Orange Side B" /></a>
       <br />
-      <sub><b>iPad Pro Workbench</b> · Dual-Column Studio</sub>
+      <sub><b>Studio Orange (Side B)</b> · Direct 3D Keys</sub>
     </td>
   </tr>
 </table>
@@ -105,11 +99,5 @@ Open-source 3D virtual cassette player for iOS & iPadOS — anisotropic brushed-
 ---
 
 <p align="center">
-  <a href="mailto:edithxu1025@gmail.com">
-    <img src="https://img.shields.io/badge/Email-edithxu1025%40gmail.com-161B22?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/YanbingXu">
-    <img src="https://img.shields.io/badge/GitHub-%40YanbingXu-161B22?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub" />
-  </a>
+  <a href="mailto:edithxu1025@gmail.com"><img src="https://img.shields.io/badge/Email-edithxu1025%40gmail.com-161B22?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" /></a>&nbsp;&nbsp;<a href="https://github.com/YanbingXu"><img src="https://img.shields.io/badge/GitHub-%40YanbingXu-161B22?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub" /></a>
 </p>
